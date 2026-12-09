@@ -26,8 +26,8 @@ struct ToastView: View {
         .padding(.trailing, AppSpacing.l)
         .padding(.vertical, AppSpacing.m)
         .background(Capsule().fill(Color.bgCard))
-        .overlay(Capsule().stroke(Color.borderCard, lineWidth: 1))
-        .shadow(color: .black.opacity(0.16), radius: 14, y: 6)
+        .overlay(Capsule().stroke(Color.ink, lineWidth: 1.5))
+        .shadow(color: Color.ink, radius: 0, x: 2, y: 2)
         .onAppear { go = true }
         .accessibilityElement(children: .combine)
     }
